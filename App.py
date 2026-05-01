@@ -23,9 +23,9 @@ st.set_page_config(
 # =====================================
 BASE_DIR = os.path.dirname(__file__)
 
-MODEL_PATH = os.path.join(BASE_DIR, "models", "final_ET.joblib")
-PREPROCESSOR_PATH = os.path.join(BASE_DIR, "models", "final_preprocessor.joblib")
-FEATURES_PATH = os.path.join(BASE_DIR, "models", "final_top10_features.joblib")
+MODEL_PATH = os.path.join(BASE_DIR, "final_ET.joblib")
+PREPROCESSOR_PATH = os.path.join(BASE_DIR, "final_preprocessor.joblib")
+FEATURES_PATH = os.path.join(BASE_DIR, "final_top10_features.joblib")
 IMAGE_PATH = os.path.join(BASE_DIR, "FEP.png")
 
 # =====================================
